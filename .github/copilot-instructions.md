@@ -1,0 +1,3 @@
+- [x] Convert HTML storyboard prototype into a React + Vite project.
+- [ ] Verify project compiles successfully.
+- [ ] Optionally implement missing AI generation features after initial conversion.
